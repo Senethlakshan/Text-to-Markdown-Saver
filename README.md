@@ -6,7 +6,7 @@
 
 ## ✅ v1.2 
 
-The right-click context menu now works properly! 
+The right-click context menu and works properly! 
 
 ---
 
@@ -50,16 +50,6 @@ The right-click context menu now works properly!
 3. Add title (optional)
 4. Click "Save as Markdown"
 ```
-
----
-
-## 🔧 What Was Fixed
-
-| Issue | Solution |
-|-------|----------|
-| Right-click not working | Fixed: Uses `chrome.scripting.executeScript` to get selection |
-| No notification | Added: Toast shows "✅ Saved as Markdown!" |
-| Downloads permission | Added: Required for file downloads |
 
 ---
 
